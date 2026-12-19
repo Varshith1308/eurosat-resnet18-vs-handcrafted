@@ -1,0 +1,19 @@
+setting,value
+backbone,"ResNet-18, torchvision IMAGENET1K_V1 weights"
+regime,(ii) layer4 + head
+trainable_params,8398858
+input_px,224
+eval_transform,"ImageClassification(     crop_size=[224]     resize_size=[256]     mean=[0.485, 0.456, 0.406]     std=[0.229, 0.224, 0.225]     interpolation=InterpolationMode.BILINEAR )"
+augmentation,"RandomResizedCrop(0.7-1.0), H+V flips, random 90-degree rotation, ColorJitter(0.1,0.1,0.1)"
+optimizer,"AdamW, weight_decay=1e-4"
+lr_head,0.001
+lr_backbone,0.0001
+batch_size,32
+loss,CrossEntropyLoss
+max_epochs,15
+early_stopping,"VAL macro-F1, patience 3"
+best_epoch,6
+seed,5222
+trained_on,TRAIN only (2099 images)
+val_macro_f1,0.9645
+device,cuda

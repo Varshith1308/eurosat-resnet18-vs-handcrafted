@@ -1,0 +1,10 @@
+check,count
+images checked,3000
+duplicate groups (same 16x16 hash),10
+images in duplicate groups,120
+duplicate groups that cross splits,8
+grayscale images,0
+images with a flat 2-px border strip,449
+near-uniform images (pixel std < 5),5
+smallest side (px),64
+largest side (px),64

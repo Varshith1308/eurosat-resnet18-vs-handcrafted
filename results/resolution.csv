@@ -1,0 +1,3 @@
+input_px,probe_val_macro_f1,forward_ms_per_image,ft_regime,ft_val_macro_f1,ft_val_accuracy,ft_best_epoch,ft_epoch_s,ft_train_s
+224,0.9173956890168187,1.015,(ii) layer4 + head,0.9645191589133979,0.9645232815964523,6,9.39,84.5
+160,0.913389599580355,0.581,(ii) layer4 + head,0.9644642059213806,0.9645232815964523,4,5.66,39.6

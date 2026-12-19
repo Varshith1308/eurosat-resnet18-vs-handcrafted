@@ -1,0 +1,3 @@
+baseline,val_accuracy,val_macro_f1
+majority (most_frequent),0.0998,0.0181
+stratified random,0.0976,0.0957

@@ -1,0 +1,4 @@
+regime,best_epoch,epochs_run,epoch_s_mean,val_macro_f1,device
+(i) head only,15,15,9.24,0.9310508368171467,cuda
+(ii) layer4 + head,6,9,9.18,0.9645191589133979,cuda
+(iii) full network,2,5,10.32,0.9400254550078776,cuda

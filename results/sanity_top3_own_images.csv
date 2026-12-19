@@ -1,0 +1,11 @@
+class,imagenet_top3
+AnnualCrop,pick (0.352); ski mask (0.094); bathing cap (0.064)
+Forest,letter opener (0.073); bolo tie (0.037); grey whale (0.026)
+HerbaceousVegetation,sweatshirt (0.059); velvet (0.046); bulletproof vest (0.045)
+Highway,oxygen mask (0.785); gasmask (0.047); magnetic compass (0.017)
+Industrial,hand-held computer (0.068); garbage truck (0.049); slot (0.043)
+Pasture,bulletproof vest (0.41); thresher (0.119); knee pad (0.038)
+PermanentCrop,solar dish (0.059); yawl (0.039); trimaran (0.036)
+Residential,tick (0.143); isopod (0.049); ground beetle (0.037)
+River,grey whale (0.322); barn spider (0.065); sturgeon (0.049)
+SeaLake,nematode (0.032); space shuttle (0.03); parachute (0.019)

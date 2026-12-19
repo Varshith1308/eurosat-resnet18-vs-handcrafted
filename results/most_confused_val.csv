@@ -1,0 +1,4 @@
+class_a,class_b,errors_total,a_as_b,b_as_a
+Forest,HerbaceousVegetation,3,0,3
+AnnualCrop,PermanentCrop,2,1,1
+HerbaceousVegetation,Pasture,2,2,0

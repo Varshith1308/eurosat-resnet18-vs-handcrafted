@@ -1,0 +1,3 @@
+embedding,silhouette_euclidean,silhouette_cosine,knn5_val_accuracy
+frozen ImageNet (224 px),0.0744623,0.17484982,0.8647450110864745
+fine-tuned final model,0.27752712,0.46860248,0.9623059866962306

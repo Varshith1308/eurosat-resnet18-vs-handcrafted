@@ -1,0 +1,12 @@
+label,train,val,test
+AnnualCrop,210,45,45
+Forest,210,45,45
+HerbaceousVegetation,209,46,45
+Highway,210,45,45
+Industrial,210,45,45
+Pasture,210,45,45
+PermanentCrop,210,45,45
+Residential,210,45,45
+River,210,45,45
+SeaLake,210,45,45
+TOTAL,2099,451,450
